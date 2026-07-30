@@ -1,0 +1,9 @@
+# Ultralytics YOLO dataset config for the Mesquite detector
+# Paths are relative to this file's directory.
+path: .
+train: train/images
+val: val/images
+test: test/images
+
+nc: 1
+names: ['Mesquite']

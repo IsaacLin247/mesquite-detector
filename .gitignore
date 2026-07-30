@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights & runs
+*.pt
+*.onnx
+runs/
+experiments/
+weights/
+
+# Data (not tracked — see README)
+data/train/
+data/val/
+data/test/
+data_tiled/
+*.zip
+*.jpg
+*.jpeg
+*.png
+
+# Keep the report PDF and any doc figures
+!report/*.pdf

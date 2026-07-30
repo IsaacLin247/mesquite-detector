@@ -1,0 +1,5 @@
+ultralytics==8.3.204
+pyyaml
+pandas
+matplotlib
+pillow
