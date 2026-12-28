@@ -11,10 +11,9 @@ runs/
 experiments/
 weights/
 
-# Data (not tracked — see README)
-data/train/
-data/val/
-data/test/
+# Local copies of the GitHub release dataset and generated tiles
+/data/
+/data_original/
 data_tiled/
 *.zip
 *.jpg
